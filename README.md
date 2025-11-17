@@ -5,7 +5,7 @@ The script reads daily prices from a CSV file, calculates daily returns and uses
 
 The goal of this project is to practice working with time series data and to connect basic Python skills with a simple risk perspective.
 
----
+
 
 ## How it works
 
